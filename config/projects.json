@@ -2,7 +2,7 @@
   "projects": [
     {
       "name": "CinderExtras2",
-      "repo": "LuciferWPF910/CinderExtras2",
+      "repo": "LuciferWPF910/cinderextras2",
       "blurb": "The core Forge mod behind Cinder: creatures, magic, systems.",
       "areas": [
         { "area": "Models",      "match": [".geo.json", "/geo/", ".bbmodel"] },
@@ -22,20 +22,26 @@
     {
       "name": "CinderRPG",
       "repo": "LuciferWPF910/CinderRPG",
-      "blurb": "The Cinder world itself: content, NPCs, quests and models.",
+      "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
       "areas": [
-        { "area": "Models",      "match": [".geo.json", "/geo/", ".bbmodel", "/models/"] },
-        { "area": "Animations",  "match": ["/animations/", ".animation.json"] },
-        { "area": "Textures",    "match": ["/textures/", ".png"] },
-        { "area": "Audio",       "match": ["/sounds/", ".ogg"] },
-        { "area": "NPCs",        "match": ["npc", "customnpcs"] },
+        { "area": "Archives",    "match": [".zip", ".7z", ".rar", ".tar", ".gz"] },
+        { "area": "Skript",      "match": [".sk"] },
+        { "area": "NPCs",        "match": ["customnpcs", "/npcs/", "npc"] },
         { "area": "Quests",      "match": ["quest", "dialog"] },
-        { "area": "Scripts",     "match": [".sk", ".js", ".py"] },
-        { "area": "Config",      "match": [".json", ".cfg", ".toml", ".yml"] }
+        { "area": "Models",      "match": [".geo.json", ".bbmodel", "/geo/", "/models/", ".obj"] },
+        { "area": "Animations",  "match": ["/animations/", ".animation.json"] },
+        { "area": "Textures",    "match": ["/textures/", ".png", ".jpg", ".jpeg", ".gif"] },
+        { "area": "Audio",       "match": ["/sounds/", ".ogg", ".wav", ".mp3"] },
+        { "area": "Structures",  "match": [".schematic", ".schem", ".nbt", ".litematic", "/structures/"] },
+        { "area": "Builds",      "match": [".jar"] },
+        { "area": "Java",        "match": [".java"] },
+        { "area": "Python",      "match": [".py"] },
+        { "area": "Scripts",     "match": [".js", ".ts", ".sh", ".bat", ".ps1", ".lua"] },
+        { "area": "Config",      "match": [".json", ".cfg", ".toml", ".yml", ".yaml", ".properties", ".conf", ".ini"] },
+        { "area": "Docs",        "match": [".md", ".txt", ".pdf", ".docx"] }
       ]
     }
   ],
-
   "tracker": {
     "repo": "LuciferWPF910/Cinder-IssueTracker",
     "url": "github.com/LuciferWPF910/Cinder-IssueTracker"
