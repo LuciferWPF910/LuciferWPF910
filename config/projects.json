@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "name": "CinderExtras2",
+      "repo": "LuciferWPF910/CinderExtras2",
+      "blurb": "The core Forge mod behind Cinder: creatures, magic, systems.",
+      "areas": [
+        { "area": "Models",      "match": [".geo.json", "/geo/", ".bbmodel"] },
+        { "area": "Animations",  "match": ["/animations/", ".animation.json"] },
+        { "area": "Textures",    "match": ["/textures/", ".png"] },
+        { "area": "Audio",       "match": ["/sounds/", ".ogg"] },
+        { "area": "Shaders",     "match": ["/shaders/", ".fsh", ".vsh", ".glsl"] },
+        { "area": "Language",    "match": ["/lang/"] },
+        { "area": "Creatures",   "match": ["/entity/", "entity"] },
+        { "area": "Commands",    "match": ["/command/", "command"] },
+        { "area": "Interface",   "match": ["gui", "screen", "overlay", "hud"] },
+        { "area": "Networking",  "match": ["packet", "network"] },
+        { "area": "Gameplay",    "match": [".java"] },
+        { "area": "Build",       "match": ["gradle", ".properties"] }
+      ]
+    },
+    {
+      "name": "CinderRPG",
+      "repo": "LuciferWPF910/CinderRPG",
+      "blurb": "The Cinder world itself: content, NPCs, quests and models.",
+      "areas": [
+        { "area": "Models",      "match": [".geo.json", "/geo/", ".bbmodel", "/models/"] },
+        { "area": "Animations",  "match": ["/animations/", ".animation.json"] },
+        { "area": "Textures",    "match": ["/textures/", ".png"] },
+        { "area": "Audio",       "match": ["/sounds/", ".ogg"] },
+        { "area": "NPCs",        "match": ["npc", "customnpcs"] },
+        { "area": "Quests",      "match": ["quest", "dialog"] },
+        { "area": "Scripts",     "match": [".sk", ".js", ".py"] },
+        { "area": "Config",      "match": [".json", ".cfg", ".toml", ".yml"] }
+      ]
+    }
+  ],
+
+  "tracker": {
+    "repo": "LuciferWPF910/Cinder-IssueTracker",
+    "url": "github.com/LuciferWPF910/Cinder-IssueTracker"
+  }
+}
