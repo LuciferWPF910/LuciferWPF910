@@ -7,12 +7,12 @@
 <rect x="0.5" y="0.5" width="409" height="339" rx="12" fill="#120e1a" stroke="#3b2c52"/>
 <text x="22" y="38" class="t" font-size="19" font-weight="700">CinderRPG</text>
 <text x="22" y="58" class="t d" font-size="11.5">Everything else behind Cinder: Skripts, NPCs, quests, models and tools.</text>
-<rect x="342.0" y="22" width="50.0" height="20" rx="10" fill="#5e5178" fill-opacity="0.15" stroke="#5e5178"/><circle cx="351.0" cy="32" r="3.5" fill="#5e5178"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="358.0" y="36" class="m" font-size="10.5" fill="#5e5178" style="fill:#5e5178">QUIET</text>
-<text x="22" y="96" class="t" font-size="24" font-weight="700" style="fill:#ff6fb3">4</text>
+<rect x="334.8" y="22" width="57.2" height="20" rx="10" fill="#a46bff" fill-opacity="0.15" stroke="#a46bff"/><circle cx="343.8" cy="32" r="3.5" fill="#a46bff"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="350.8" y="36" class="m" font-size="10.5" fill="#a46bff" style="fill:#a46bff">ACTIVE</text>
+<text x="22" y="96" class="t" font-size="24" font-weight="700" style="fill:#ff6fb3">6</text>
 <text x="22" y="112" class="m f" font-size="9.5" letter-spacing="1">THIS WEEK COMMITS</text>
 <text x="147" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">24</text>
 <text x="147" y="112" class="m f" font-size="9.5" letter-spacing="1">30 DAYS COMMITS</text>
-<text x="272" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">441</text>
+<text x="272" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">443</text>
 <text x="272" y="112" class="m f" font-size="9.5" letter-spacing="1">12 MONTHS COMMITS</text>
 <rect x="22.0" y="128.0" width="5.6" height="5.6" rx="1.3" fill="#6a43a6"/>
 <rect x="22.0" y="134.9" width="5.6" height="5.6" rx="1.3" fill="#6a43a6"/>
@@ -373,13 +373,13 @@
 <rect x="367.0" y="169.4" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
 <rect x="373.9" y="128.0" width="5.6" height="5.6" rx="1.3" fill="#6a43a6"/>
 <rect x="373.9" y="134.9" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
-<rect x="373.9" y="141.8" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
+<rect x="373.9" y="141.8" width="5.6" height="5.6" rx="1.3" fill="#6a43a6"/>
 <rect x="373.9" y="148.7" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
 <rect x="373.9" y="155.6" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
 <rect x="373.9" y="162.5" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
 <rect x="373.9" y="169.4" width="5.6" height="5.6" rx="1.3" fill="#241b33"/>
-<text x="22" y="194" class="m f" font-size="9.5">220 active days  |  streak 0  |  +0 / -0 lines (4 wk)</text>
+<text x="22" y="194" class="m f" font-size="9.5">221 active days  |  streak 0  |  +0 / -0 lines (4 wk)</text>
 <text x="22" y="258" class="m f" font-size="9.5" letter-spacing="1">WORKING ON (LAST 14 DAYS)</text>
 <rect x="22.0" y="268" width="95.3" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="30.0" y="282" class="t" font-size="10.5">Archives 100%</text>
-<text x="392" y="328" class="m f" font-size="9" text-anchor="end">last push 2 days ago</text>
+<text x="392" y="328" class="m f" font-size="9" text-anchor="end">last push 11 h ago</text>
 </svg>
