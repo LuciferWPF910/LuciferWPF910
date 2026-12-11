@@ -10,12 +10,12 @@
 <circle cx="22" cy="16" r="5.5" fill="#ff6fb3"/><circle cx="40" cy="16" r="5.5" fill="#a46bff"/><circle cx="58" cy="16" r="5.5" fill="#f6c56b"/>
 <text x="420" y="20" class="m f" font-size="11" text-anchor="middle">luci@bighat-studios: ~</text>
 <g class="fade" style="animation-delay:0.15s"><text x="22" y="62" class="m" font-size="13" style="fill:#ff6fb3">luci@bighat</text><text x="110" y="62" class="m" font-size="13" style="fill:#a46bff">~ $</text><text x="146" y="62" class="m" font-size="13">bighat status --live</text></g>
-<text x="40" y="84" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:0.50s">CinderExtras2      19 commits / 12 mo      1 this week   pushed 4 days ago</text>
-<text x="40" y="106" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:0.85s">CinderRPG         443 commits / 12 mo      4 this week   pushed 2 days ago</text>
-<text x="40" y="128" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:1.20s">Issue tracker      56 open    655 fixed this month   last fix 21 h ago</text>
+<text x="40" y="84" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:0.50s">CinderExtras2      19 commits / 12 mo      1 this week   pushed 5 days ago</text>
+<text x="40" y="106" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:0.85s">CinderRPG         445 commits / 12 mo      6 this week   pushed 14 h ago</text>
+<text x="40" y="128" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:1.20s">Issue tracker      56 open    655 fixed this month   last fix 1 days ago</text>
 <g class="fade" style="animation-delay:1.55s"><text x="22" y="150" class="m" font-size="13" style="fill:#ff6fb3">luci@bighat</text><text x="110" y="150" class="m" font-size="13" style="fill:#a46bff">~ $</text><text x="146" y="150" class="m" font-size="13">uptime --dev</text></g>
-<text x="40" y="172" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:1.90s">coding streak 0 days   |   221 active days this year   |   server: online</text>
+<text x="40" y="172" class="m fade" font-size="12.5" xml:space="preserve" style="fill:#9a8cb3;animation-delay:1.90s">coding streak 1 days   |   222 active days this year   |   server: online</text>
 <g class="fade" style="animation-delay:2.25s"><text x="22" y="194" class="m" font-size="13" style="fill:#ff6fb3">luci@bighat</text><text x="110" y="194" class="m" font-size="13" style="fill:#a46bff">~ $</text><text x="146" y="194" class="m" font-size="13"></text></g>
 <rect x="148" y="182" width="8" height="15" fill="#ece6f7" class="fade" style="animation-delay:2.25s"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
-<text x="822" y="224" class="m f" font-size="9" text-anchor="end">updated 10 Dec 2026 22:40 UTC</text>
+<text x="822" y="224" class="m f" font-size="9" text-anchor="end">updated 11 Dec 2026 15:04 UTC</text>
 </svg>

@@ -411,9 +411,9 @@
    "repo": "LuciferWPF910/CinderRPG",
    "name": "CinderRPG",
    "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
-   "commits_7": 4,
+   "commits_7": 6,
    "commits_30": 24,
-   "commits_year": 443,
+   "commits_year": 445,
    "days": [
     2,
     2,
@@ -777,7 +777,7 @@
     2,
     0,
     0,
-    0,
+    2,
     0
    ],
    "lines_added": 0,
@@ -789,9 +789,9 @@
      1.0
     ]
    ],
-   "last_push": "2026-12-08T12:07:12Z",
-   "streak": 0,
-   "active_days": 221
+   "last_push": "2026-12-11T00:07:15Z",
+   "streak": 1,
+   "active_days": 222
   }
  ],
  "tracker": {
@@ -852,7 +852,7 @@
    ],
    [
     "Stale",
-    43
+    44
    ],
    [
     "Investigating",

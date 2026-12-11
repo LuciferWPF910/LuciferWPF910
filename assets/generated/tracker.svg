@@ -52,8 +52,8 @@
 <rect x="183.9" y="160" width="89.2" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="191.9" y="174" class="t" font-size="10.5">Patched  261</text>
 <rect x="279.1" y="160" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="287.1" y="174" class="t" font-size="10.5">invalid  65</text>
 <rect x="368.2" y="160" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="376.2" y="174" class="t" font-size="10.5">NPC Bug  56</text>
-<rect x="24.0" y="186" width="70.9" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="32.0" y="200" class="t" font-size="10.5">Stale  43</text>
+<rect x="24.0" y="186" width="70.9" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="32.0" y="200" class="t" font-size="10.5">Stale  44</text>
 <rect x="100.9" y="186" width="119.7" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="108.9" y="200" class="t" font-size="10.5">Investigating  28</text>
 <rect x="226.6" y="186" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="234.6" y="200" class="t" font-size="10.5">Exploit  22</text>
-<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 21 h ago</text>
+<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 1 days ago</text>
 </svg>
