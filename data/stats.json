@@ -412,8 +412,8 @@
    "name": "CinderRPG",
    "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
    "commits_7": 6,
-   "commits_30": 24,
-   "commits_year": 437,
+   "commits_30": 26,
+   "commits_year": 439,
    "days": [
     2,
     2,
@@ -777,7 +777,7 @@
     0,
     2,
     0,
-    0,
+    2,
     0
    ],
    "lines_added": 0,
@@ -789,9 +789,9 @@
      1.0
     ]
    ],
-   "last_push": "2026-12-16T00:07:14Z",
-   "streak": 0,
-   "active_days": 218
+   "last_push": "2026-12-18T04:35:43Z",
+   "streak": 1,
+   "active_days": 219
   }
  ],
  "tracker": {
