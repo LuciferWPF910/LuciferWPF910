@@ -779,9 +779,9 @@
  ],
  "tracker": {
   "repo": "LuciferWPF910/Cinder-IssueTracker",
-  "open": 69,
+  "open": 72,
   "closed": 668,
-  "reported_30": 737,
+  "reported_30": 740,
   "fixed_30": 668,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
@@ -794,9 +794,9 @@
    0,
    691,
    3,
-   1,
-   23,
-   19
+   4,
+   20,
+   22
   ],
   "weekly_fixed": [
    0,
@@ -809,13 +809,13 @@
    627,
    17,
    1,
-   10,
-   13
+   11,
+   12
   ],
   "labels": [
    [
     "bug",
-    650
+    653
    ],
    [
     "Solved",
