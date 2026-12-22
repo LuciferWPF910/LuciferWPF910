@@ -394,9 +394,9 @@
    "repo": "LuciferWPF910/CinderRPG",
    "name": "CinderRPG",
    "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
-   "commits_7": 6,
-   "commits_30": 24,
-   "commits_year": 429,
+   "commits_7": 8,
+   "commits_30": 26,
+   "commits_year": 431,
    "days": [
     2,
     2,
@@ -757,7 +757,7 @@
     0,
     2,
     0,
-    0,
+    2,
     0,
     0,
     0,
@@ -772,16 +772,16 @@
      1.0
     ]
    ],
-   "last_push": "2026-12-20T06:23:46Z",
+   "last_push": "2026-12-22T12:07:18Z",
    "streak": 0,
-   "active_days": 214
+   "active_days": 215
   }
  ],
  "tracker": {
   "repo": "LuciferWPF910/Cinder-IssueTracker",
-  "open": 75,
+  "open": 78,
   "closed": 668,
-  "reported_30": 743,
+  "reported_30": 746,
   "fixed_30": 668,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
@@ -792,11 +792,11 @@
    0,
    0,
    0,
-   692,
-   3,
-   7,
-   17,
-   24
+   693,
+   2,
+   9,
+   16,
+   26
   ],
   "weekly_fixed": [
    0,
@@ -808,14 +808,14 @@
    0,
    627,
    17,
-   1,
-   11,
+   4,
+   8,
    12
   ],
   "labels": [
    [
     "bug",
-    656
+    659
    ],
    [
     "Solved",
