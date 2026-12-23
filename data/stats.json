@@ -781,7 +781,7 @@
   "repo": "LuciferWPF910/Cinder-IssueTracker",
   "open": 79,
   "closed": 668,
-  "reported_30": 56,
+  "reported_30": 55,
   "fixed_30": 41,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
@@ -794,9 +794,9 @@
    0,
    693,
    2,
-   12,
-   16,
-   24
+   13,
+   19,
+   20
   ],
   "weekly_fixed": [
    0,
