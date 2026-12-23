@@ -10,7 +10,7 @@
 <rect x="334.8" y="22" width="57.2" height="20" rx="10" fill="#a46bff" fill-opacity="0.15" stroke="#a46bff"/><circle cx="343.8" cy="32" r="3.5" fill="#a46bff"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="350.8" y="36" class="m" font-size="10.5" fill="#a46bff" style="fill:#a46bff">ACTIVE</text>
 <text x="22" y="96" class="t" font-size="24" font-weight="700" style="fill:#ff6fb3">6</text>
 <text x="22" y="112" class="m f" font-size="9.5" letter-spacing="1">THIS WEEK COMMITS</text>
-<text x="147" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">26</text>
+<text x="147" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">24</text>
 <text x="147" y="112" class="m f" font-size="9.5" letter-spacing="1">30 DAYS COMMITS</text>
 <text x="272" y="96" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">431</text>
 <text x="272" y="112" class="m f" font-size="9.5" letter-spacing="1">12 MONTHS COMMITS</text>
@@ -381,5 +381,5 @@
 <text x="22" y="194" class="m f" font-size="9.5">215 active days  |  streak 0  |  +0 / -0 lines (4 wk)</text>
 <text x="22" y="258" class="m f" font-size="9.5" letter-spacing="1">WORKING ON (LAST 14 DAYS)</text>
 <rect x="22.0" y="268" width="95.3" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="30.0" y="282" class="t" font-size="10.5">Archives 100%</text>
-<text x="392" y="328" class="m f" font-size="9" text-anchor="end">last push 17 h ago</text>
+<text x="392" y="328" class="m f" font-size="9" text-anchor="end">last push 1 days ago</text>
 </svg>
