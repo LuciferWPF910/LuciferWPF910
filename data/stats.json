@@ -782,7 +782,7 @@
   "open": 79,
   "closed": 670,
   "reported_30": 56,
-  "fixed_30": 43,
+  "fixed_30": 39,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
    0,
@@ -794,8 +794,8 @@
    0,
    694,
    1,
-   15,
-   20,
+   16,
+   19,
    19
   ],
   "weekly_fixed": [

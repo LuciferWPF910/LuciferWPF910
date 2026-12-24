@@ -12,7 +12,7 @@
 <text x="24" y="116" class="m f" font-size="9.5" letter-spacing="1">OPEN</text>
 <text x="116" y="100" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">670</text>
 <text x="116" y="116" class="m f" font-size="9.5" letter-spacing="1">CLOSED</text>
-<text x="208" y="100" class="t" font-size="24" font-weight="700" style="fill:#6fe0a8">43</text>
+<text x="208" y="100" class="t" font-size="24" font-weight="700" style="fill:#6fe0a8">39</text>
 <text x="208" y="116" class="m f" font-size="9.5" letter-spacing="1">FIXED 30D</text>
 <text x="300" y="100" class="t" font-size="24" font-weight="700" style="fill:#ece6f7">56</text>
 <text x="300" y="116" class="m f" font-size="9.5" letter-spacing="1">REPORTED 30D</text>
@@ -36,9 +36,9 @@
 <rect x="698.5" y="83.9" width="9.2" height="102.1" rx="2" fill="#a46bff"/>
 <rect x="713.7" y="185.8" width="9.2" height="1.5" rx="2" fill="#ff6fb3"/>
 <rect x="724.8" y="186.0" width="9.2" height="1.5" rx="2" fill="#a46bff"/>
-<rect x="740.0" y="183.6" width="9.2" height="2.4" rx="2" fill="#ff6fb3"/>
+<rect x="740.0" y="183.5" width="9.2" height="2.5" rx="2" fill="#ff6fb3"/>
 <rect x="751.2" y="184.3" width="9.2" height="1.7" rx="2" fill="#a46bff"/>
-<rect x="766.3" y="182.8" width="9.2" height="3.2" rx="2" fill="#ff6fb3"/>
+<rect x="766.3" y="183.0" width="9.2" height="3.0" rx="2" fill="#ff6fb3"/>
 <rect x="777.5" y="183.9" width="9.2" height="2.1" rx="2" fill="#a46bff"/>
 <rect x="792.7" y="183.0" width="9.2" height="3.0" rx="2" fill="#ff6fb3"/>
 <rect x="803.8" y="185.7" width="9.2" height="1.5" rx="2" fill="#a46bff"/>
@@ -55,5 +55,5 @@
 <rect x="24.0" y="186" width="70.9" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="32.0" y="200" class="t" font-size="10.5">Stale  46</text>
 <rect x="100.9" y="186" width="119.7" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="108.9" y="200" class="t" font-size="10.5">Investigating  30</text>
 <rect x="226.6" y="186" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="234.6" y="200" class="t" font-size="10.5">Exploit  22</text>
-<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 52 min ago</text>
+<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 9 h ago</text>
 </svg>
