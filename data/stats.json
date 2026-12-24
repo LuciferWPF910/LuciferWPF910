@@ -780,9 +780,9 @@
  "tracker": {
   "repo": "LuciferWPF910/Cinder-IssueTracker",
   "open": 79,
-  "closed": 669,
-  "reported_30": 55,
-  "fixed_30": 42,
+  "closed": 670,
+  "reported_30": 56,
+  "fixed_30": 43,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
    0,
@@ -795,8 +795,8 @@
    694,
    1,
    15,
-   18,
-   20
+   20,
+   19
   ],
   "weekly_fixed": [
    0,
@@ -810,12 +810,12 @@
    0,
    11,
    13,
-   1
+   2
   ],
   "labels": [
    [
     "bug",
-    661
+    662
    ],
    [
     "Solved",
@@ -846,6 +846,6 @@
     22
    ]
   ],
-  "last_fix": "2026-12-24T01:24:25Z"
+  "last_fix": "2026-12-24T12:58:45Z"
  }
 }
