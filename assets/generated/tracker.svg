@@ -36,11 +36,11 @@
 <rect x="698.5" y="83.9" width="9.2" height="102.1" rx="2" fill="#a46bff"/>
 <rect x="713.7" y="185.8" width="9.2" height="1.5" rx="2" fill="#ff6fb3"/>
 <rect x="724.8" y="186.0" width="9.2" height="1.5" rx="2" fill="#a46bff"/>
-<rect x="740.0" y="183.5" width="9.2" height="2.5" rx="2" fill="#ff6fb3"/>
+<rect x="740.0" y="183.0" width="9.2" height="3.0" rx="2" fill="#ff6fb3"/>
 <rect x="751.2" y="184.3" width="9.2" height="1.7" rx="2" fill="#a46bff"/>
-<rect x="766.3" y="182.7" width="9.2" height="3.3" rx="2" fill="#ff6fb3"/>
+<rect x="766.3" y="183.0" width="9.2" height="3.0" rx="2" fill="#ff6fb3"/>
 <rect x="777.5" y="183.9" width="9.2" height="2.1" rx="2" fill="#a46bff"/>
-<rect x="792.7" y="183.0" width="9.2" height="3.0" rx="2" fill="#ff6fb3"/>
+<rect x="792.7" y="183.1" width="9.2" height="2.9" rx="2" fill="#ff6fb3"/>
 <rect x="803.8" y="185.7" width="9.2" height="1.5" rx="2" fill="#a46bff"/>
 <line x1="500" y1="186" x2="816" y2="186" stroke="#3b2c52"/>
 <circle cx="504" cy="206" r="4" fill="#ff6fb3"/><text x="512" y="210" class="t d" font-size="10.5">reported</text>
@@ -52,8 +52,8 @@
 <rect x="183.9" y="160" width="89.2" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="191.9" y="174" class="t" font-size="10.5">Patched  274</text>
 <rect x="279.1" y="160" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="287.1" y="174" class="t" font-size="10.5">invalid  68</text>
 <rect x="368.2" y="160" width="83.1" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="376.2" y="174" class="t" font-size="10.5">NPC Bug  56</text>
-<rect x="24.0" y="186" width="70.9" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="32.0" y="200" class="t" font-size="10.5">Stale  46</text>
+<rect x="24.0" y="186" width="70.9" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="32.0" y="200" class="t" font-size="10.5">Stale  47</text>
 <rect x="100.9" y="186" width="119.7" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="108.9" y="200" class="t" font-size="10.5">Investigating  30</text>
 <rect x="226.6" y="186" width="101.4" height="20" rx="6" fill="#221a30" stroke="#3b2c52"/><text x="234.6" y="200" class="t" font-size="10.5">Needs Info  22</text>
-<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 1 days ago</text>
+<text x="816" y="238" class="m f" font-size="9" text-anchor="end">last fix 2 days ago</text>
 </svg>
