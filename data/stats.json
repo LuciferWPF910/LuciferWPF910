@@ -6,17 +6,10 @@
    "blurb": "The core Forge mod behind Cinder: creatures, magic, systems.",
    "commits_7": 0,
    "commits_30": 1,
-   "commits_year": 17,
+   "commits_year": 16,
    "days": [
     0,
     0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     1,
     0,
@@ -352,6 +345,13 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -388,23 +388,16 @@
    "areas": [],
    "last_push": "2026-12-06T08:46:57Z",
    "streak": 0,
-   "active_days": 17
+   "active_days": 16
   },
   {
    "repo": "LuciferWPF910/CinderRPG",
    "name": "CinderRPG",
    "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
    "commits_7": 6,
-   "commits_30": 24,
-   "commits_year": 433,
+   "commits_30": 26,
+   "commits_year": 423,
    "days": [
-    2,
-    2,
-    0,
-    2,
-    2,
-    2,
-    2,
     2,
     0,
     2,
@@ -761,6 +754,13 @@
     0,
     0,
     2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "lines_added": 0,
@@ -772,9 +772,9 @@
      1.0
     ]
    ],
-   "last_push": "2026-12-25T00:07:16Z",
-   "streak": 1,
-   "active_days": 216
+   "last_push": "2026-12-27T12:07:12Z",
+   "streak": 0,
+   "active_days": 211
   }
  ],
  "tracker": {
