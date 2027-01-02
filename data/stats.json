@@ -395,7 +395,7 @@
    "name": "CinderRPG",
    "blurb": "Everything else behind Cinder: Skripts, NPCs, quests, models and tools.",
    "commits_7": 6,
-   "commits_30": 26,
+   "commits_30": 24,
    "commits_year": 427,
    "days": [
     2,
@@ -779,9 +779,9 @@
  ],
  "tracker": {
   "repo": "LuciferWPF910/Cinder-IssueTracker",
-  "open": 86,
+  "open": 88,
   "closed": 670,
-  "reported_30": 61,
+  "reported_30": 63,
   "fixed_30": 26,
   "median_fix_hours": 0.7055555555555556,
   "weekly_reported": [
@@ -793,10 +793,10 @@
    0,
    694,
    1,
-   16,
-   21,
    19,
-   5
+   19,
+   18,
+   7
   ],
   "weekly_fixed": [
    0,
@@ -815,7 +815,7 @@
   "labels": [
    [
     "bug",
-    669
+    671
    ],
    [
     "Solved",
@@ -831,7 +831,7 @@
    ],
    [
     "NPC Bug",
-    56
+    57
    ],
    [
     "Stale",
